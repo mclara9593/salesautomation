@@ -1,6 +1,6 @@
 # 
 
-<h3 align="center">titulo</h3>
+<h3 align="center">SalesAutomation</h3>
 
 <p align="center">
   descrição
@@ -10,7 +10,7 @@
 
 ![Status](https://img.shields.io/badge/Status-Desenvolvimento-green)
 ![Language](https://img.shields.io/badge/Linguagem-%20Python-blue)
-![Platform](https://img.shields.io/badge/Hardware-DE1--SoC-orange)
+![Platform](https://img.shields.io/badge/Winthor-Exel-orange)
 
 </div>
 

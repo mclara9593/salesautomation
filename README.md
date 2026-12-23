@@ -32,12 +32,12 @@
 ## 📄Sobre o Projeto
 Conjunto de scripts que realizam subtarefas independentes,todas voltadas para necessidades de compra e vendas no setor automotivo 
 
-## 🧾Funcionalidades
+## 🧾 Funcionalidades
 
-### Extrair campos de imagens e PDF
-
-### Formatar pedido de compra
-
+| | Consulta automática no Banco de dados | Formatar pedido de compra | Consulta otimizada em sites parceiros Banco de dados |
+|---|---|---|---|
+| **O que faz** | | Recebe o pedido de compra em PDF e extrai as colunas necessárias (código de fábrica, quantidade e valor unitário, respectivamente). Cola o resultado em XML sem formatação, pronto para anexo na rotina 220 do Winthor. | |
+| **Onde está no código** | | `C:\Users\vendas5\Desktop\ClaraUtils\salesautomation\formatarPedido` | |
 
 
 ## 📦Instalação
